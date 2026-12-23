@@ -3,7 +3,7 @@
 
 package:
   name: r-leaflegend
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8922167c5f47501e38135016f9bac5b4044aed0e00ba34e527cacdb6d5f1e233
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
